@@ -1,5 +1,12 @@
 Here you can find custom commands created by the community. Feel free to add your own :)
 
+## :d[elete]
+```lua
+D = { cmd = "d" }
+```
+
+Example use case: `1,10D` to delete lines 1 to 10 in the current buffer
+
 ## :g[lobal]
 
 ```lua
